@@ -1,0 +1,393 @@
+[
+  {
+    "id": "1",
+    "numer": "M0A.1",
+    "budynek": "A",
+    "pietro": 0,
+    "metraz": 29.5,
+    "pokoje": 2,
+    "cena": 412375.49,
+    "cena30": 412375.49,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 412375.49
+      }
+    ]
+  },
+  {
+    "id": "2",
+    "numer": "M0A.2",
+    "budynek": "A",
+    "pietro": 0,
+    "metraz": 48.29,
+    "pokoje": 3,
+    "cena": 662220.57,
+    "cena30": 662220.57,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 662220.57
+      }
+    ]
+  },
+  {
+    "id": "3",
+    "numer": "M0A.3",
+    "budynek": "A",
+    "pietro": 0,
+    "metraz": 48.47,
+    "pokoje": 2,
+    "cena": 621805.63,
+    "cena30": 621805.63,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 621805.63
+      }
+    ]
+  },
+  {
+    "id": "4",
+    "numer": "M0A.4",
+    "budynek": "A",
+    "pietro": 0,
+    "metraz": 29.1,
+    "pokoje": 2,
+    "cena": 406783.95,
+    "cena30": 406783.95,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 406783.95
+      }
+    ]
+  },
+  {
+    "id": "5",
+    "numer": "M1A.1",
+    "budynek": "A",
+    "pietro": 1,
+    "metraz": 33.25,
+    "pokoje": 2,
+    "cena": 496419.84,
+    "cena30": 496419.84,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 496419.84
+      }
+    ]
+  },
+  {
+    "id": "6",
+    "numer": "M1A.2",
+    "budynek": "A",
+    "pietro": 1,
+    "metraz": 48.29,
+    "pokoje": 3,
+    "cena": 703164.21,
+    "cena30": 703164.21,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 703164.21
+      }
+    ]
+  },
+  {
+    "id": "7",
+    "numer": "M1A.3",
+    "budynek": "A",
+    "pietro": 1,
+    "metraz": 48.47,
+    "pokoje": 2,
+    "cena": 661115.29,
+    "cena30": 661115.29,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 661115.29
+      }
+    ]
+  },
+  {
+    "id": "8",
+    "numer": "M1A.4",
+    "budynek": "A",
+    "pietro": 1,
+    "metraz": 33.12,
+    "pokoje": 2,
+    "cena": 491426.61,
+    "cena30": 491426.61,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 491426.61
+      }
+    ]
+  },
+  {
+    "id": "9",
+    "numer": "M2A.1",
+    "budynek": "A",
+    "pietro": 2,
+    "metraz": 88.68,
+    "pokoje": 3,
+    "cena": 1307639.81,
+    "cena30": 1307639.81,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 1307639.81
+      }
+    ]
+  },
+  {
+    "id": "10",
+    "numer": "M2A.2",
+    "budynek": "A",
+    "pietro": 2,
+    "metraz": 48.47,
+    "pokoje": 2,
+    "cena": 656648.29,
+    "cena30": 656648.29,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 656648.29
+      }
+    ]
+  },
+  {
+    "id": "11",
+    "numer": "M2A.3",
+    "budynek": "A",
+    "pietro": 2,
+    "metraz": 33.51,
+    "pokoje": 2,
+    "cena": 491036.77,
+    "cena30": 491036.77,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 491036.77
+      }
+    ]
+  },
+  {
+    "id": "12",
+    "numer": "M0B.1",
+    "budynek": "B",
+    "pietro": 0,
+    "metraz": 31.06,
+    "pokoje": 2,
+    "cena": 429373.44,
+    "cena30": 429373.44,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 429373.44
+      }
+    ]
+  },
+  {
+    "id": "13",
+    "numer": "M0B.2",
+    "budynek": "B",
+    "pietro": 0,
+    "metraz": 48.5,
+    "pokoje": 3,
+    "cena": 692812.8,
+    "cena30": 692812.8,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 692812.8
+      }
+    ]
+  },
+  {
+    "id": "14",
+    "numer": "M0B.3",
+    "budynek": "B",
+    "pietro": 0,
+    "metraz": 48.21,
+    "pokoje": 2,
+    "cena": 688670.21,
+    "cena30": 688670.21,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 688670.21
+      }
+    ]
+  },
+  {
+    "id": "15",
+    "numer": "M0B.4",
+    "budynek": "B",
+    "pietro": 0,
+    "metraz": 30.93,
+    "pokoje": 2,
+    "cena": 427576.32,
+    "cena30": 427576.32,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 427576.32
+      }
+    ]
+  },
+  {
+    "id": "16",
+    "numer": "M1B.1",
+    "budynek": "B",
+    "pietro": 1,
+    "metraz": 34.45,
+    "pokoje": 2,
+    "cena": 469886.98,
+    "cena30": 469886.98,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 469886.98
+      }
+    ]
+  },
+  {
+    "id": "17",
+    "numer": "M1B.2",
+    "budynek": "B",
+    "pietro": 1,
+    "metraz": 48.5,
+    "pokoje": 3,
+    "cena": 706222.08,
+    "cena30": 706222.08,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 706222.08
+      }
+    ]
+  },
+  {
+    "id": "18",
+    "numer": "M1B.3",
+    "budynek": "B",
+    "pietro": 1,
+    "metraz": 48.21,
+    "pokoje": 2,
+    "cena": 701999.31,
+    "cena30": 701999.31,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 701999.31
+      }
+    ]
+  },
+  {
+    "id": "19",
+    "numer": "M1B.4",
+    "budynek": "B",
+    "pietro": 1,
+    "metraz": 34.32,
+    "pokoje": 2,
+    "cena": 509231.92,
+    "cena30": 509231.92,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 509231.92
+      }
+    ]
+  },
+  {
+    "id": "20",
+    "numer": "M2B.1",
+    "budynek": "B",
+    "pietro": 2,
+    "metraz": 34.58,
+    "pokoje": 2,
+    "cena": 471660.13,
+    "cena30": 471660.13,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 471660.13
+      }
+    ]
+  },
+  {
+    "id": "21",
+    "numer": "M2B.2",
+    "budynek": "B",
+    "pietro": 2,
+    "metraz": 48.5,
+    "pokoje": 3,
+    "cena": 706222.08,
+    "cena30": 706222.08,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 706222.08
+      }
+    ]
+  },
+  {
+    "id": "22",
+    "numer": "M2B.3",
+    "budynek": "B",
+    "pietro": 2,
+    "metraz": 48.21,
+    "pokoje": 2,
+    "cena": 701999.31,
+    "cena30": 701999.31,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 701999.31
+      }
+    ]
+  },
+  {
+    "id": "23",
+    "numer": "M2B.4",
+    "budynek": "B",
+    "pietro": 2,
+    "metraz": 34.45,
+    "pokoje": 2,
+    "cena": 511160.83,
+    "cena30": 511160.83,
+    "dostepnosc": 1,
+    "price_history": [
+      {
+        "date": "2026-11-24",
+        "cena": 511160.83
+      }
+    ]
+  }
+]
