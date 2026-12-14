@@ -2,148 +2,127 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 
+const links = [
+  { href: "#investment", label: "Inwestycja" },
+  { href: "#profits", label: "Atuty" },
+  { href: "#apartments", label: "Mieszkania" },
+  { href: "#location", label: "Lokalizacja" },
+];
+
 export default function Header() {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
 
   useEffect(() => {
-    const handleScroll = () => {
-      const scrollPosition = window.scrollY;
-
-      if (scrollPosition > 0) {
-        setIsScrolled(true);
-      } else if (scrollPosition === 0) {
-        setIsScrolled(false);
-      }
-    };
-    window.addEventListener("scroll", handleScroll);
-
-    return () => {
-      window.removeEventListener("scroll", handleScroll);
-    };
+    const onScroll = () => setIsScrolled(window.scrollY > 40);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
+
+  useEffect(() => {
+    document.body.style.overflow = isMenuOpen ? "hidden" : "";
+  }, [isMenuOpen]);
+
+  const solid = isScrolled && !isMenuOpen;
 
   return (
     <header
-      className={`fixed top-0 left-0 w-full z-30 ${
-        isScrolled ? "bg-green3" : "bg-transparent"
-      }  transition-colors duration-300`}
+      className={`fixed inset-x-0 top-0 z-40 transition-all duration-500 ${
+        solid
+          ? "bg-linen/90 shadow-[0_1px_0_rgba(28,31,29,0.08)] backdrop-blur-md"
+          : "bg-transparent"
+      }`}
     >
       <div
-        className={`md:px-8 py-4 flex justify-between items-center w-full ${
-          isMenuOpen ? "bg-green3" : ""
+        className={`container-x flex items-center justify-between transition-all duration-500 ${
+          solid ? "py-3" : "py-5 lg:py-7"
         }`}
       >
-        <div
-          className="flex items-center w-64 lg:w-80 pl-4"
-          data-aos="zoom-out"
-          data-aos-duration="1000"
+        <Link
+          href="#home"
+          className={`relative z-50 leading-none transition-colors ${
+            solid ? "text-ink" : "text-white"
+          }`}
+          onClick={() => setIsMenuOpen(false)}
         >
-          <Link href="#home" className="font-['limelight'] text-white font-bold text-[20px] md:text-[22px] lg:text-[30px] whitespace-nowrap drop-shadow-[2px_2px_4px_rgba(0,0,0,0.5)]">
-            Zakątek Ciechocińska
-          </Link>
-        </div>
+          <span className="block text-[10px] font-semibold uppercase tracking-[0.35em] opacity-80">
+            Zakątek
+          </span>
+          <span className="block font-serif text-2xl font-normal tracking-tight lg:text-[28px]">
+            Ciechocińska
+          </span>
+        </Link>
 
-        <nav
-          className="hidden md:flex justify-center space-x-7 lg:space-x-14 md:text-lg lg:text-xl w-dvw items-center"
-          data-aos="zoom-out"
-          data-aos-duration="1000"
-        >
-          <Link
-            href="#investment"
-            className="block text-white hover:text-green1 font-bold drop-shadow-[2px_2px_4px_rgba(0,0,0,0.5)]"
-          >
-            O INWESTYCJI
-          </Link>
-          <Link
-            href="#profits"
-            className="block text-white hover:text-green1 font-bold drop-shadow-[2px_2px_4px_rgba(0,0,0,0.5)]"
-          >
-            PROFITY
-          </Link>
-          <Link
-            href="#apartments"
-            className="block text-white hover:text-green1 font-bold drop-shadow-[2px_2px_4px_rgba(0,0,0,0.5)]"
-          >
-            MIESZKANIA
-          </Link>
-        </nav>
-        <div
-          className="w-1/6 flex justify-end"
-          data-aos="zoom-out"
-          data-aos-duration="1000"
-        >
-          <nav
-            className={`max-md:hidden md:text-lg lg:text-xl bg-green2 p-3  rounded-2xl w-40 text-center hover:bg-green1 ${
-              isScrolled ? "bg-green2" : ""
-            }`}
-          >
+        <nav className="hidden items-center gap-10 md:flex">
+          {links.map((l) => (
             <Link
-              href="#contact"
-              className={
-                "block text-white w-full font-bold drop-shadow-[2px_2px_4px_rgba(0,0,0,0.5)]"
-              }
+              key={l.href}
+              href={l.href}
+              className={`group relative text-sm font-medium tracking-wide transition-colors ${
+                solid ? "text-ink" : "text-white"
+              }`}
             >
-              KONTAKT
+              {l.label}
+              <span className="absolute -bottom-1 left-0 h-px w-0 bg-oak transition-all duration-300 group-hover:w-full" />
             </Link>
-          </nav>
-        </div>
+          ))}
+        </nav>
+
+        <Link
+          href="#contact"
+          className={`hidden md:inline-flex ${solid ? "btn-dark" : "btn-ghost"} !py-2.5`}
+        >
+          Umów prezentację
+        </Link>
 
         <button
-          className="md:hidden flex items-center text-white pr-4 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.5)]"
+          aria-label={isMenuOpen ? "Zamknij menu" : "Otwórz menu"}
+          className={`relative z-50 flex h-10 w-10 flex-col items-center justify-center gap-1.5 md:hidden ${
+            solid ? "text-ink" : "text-white"
+          }`}
           onClick={() => setIsMenuOpen(!isMenuOpen)}
-          data-aos="zoom-out"
-          data-aos-duration="1000"
         >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-            className="w-6 h-6"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth="2"
-              d="M4 6h16M4 12h16M4 18h16"
-            />
-          </svg>
+          <span
+            className={`block h-px w-6 bg-current transition-transform duration-300 ${
+              isMenuOpen ? "translate-y-[3.5px] rotate-45" : ""
+            }`}
+          />
+          <span
+            className={`block h-px w-6 bg-current transition-transform duration-300 ${
+              isMenuOpen ? "-translate-y-[3.5px] -rotate-45" : ""
+            }`}
+          />
         </button>
       </div>
 
-      {isMenuOpen && (
-        <div className="fixed flex flex-col items-center pt-4 bg-green3  shadow-md z-30 w-screen h-auto">
-          <Link
-            href="#investment"
-            className="text-white text-xl w-full py-5 flex justify-center hover:bg-green2 drop-shadow-[2px_2px_4px_rgba(0,0,0,0.5)]"
-            onClick={() => setIsMenuOpen(false)}
-          >
-            <p className="break-words max-w-full">O inwestycji</p>
-          </Link>
-          <Link
-            href="#profits"
-            className="text-white text-xl w-full py-5 flex justify-center hover:bg-green2 break-words max-w-full drop-shadow-[2px_2px_4px_rgba(0,0,0,0.5)]"
-            onClick={() => setIsMenuOpen(false)}
-          >
-            <p className="break-words max-w-full">Profity</p>
-          </Link>
-          <Link
-            href="#apartments"
-            className="text-white text-xl w-full py-5 flex justify-center hover:bg-green2 break-words max-w-full drop-shadow-[2px_2px_4px_rgba(0,0,0,0.5)]"
-            onClick={() => setIsMenuOpen(false)}
-          >
-            <p className="break-words max-w-full">Mieszkania</p>
-          </Link>
-          <Link
-            href="#contact"
-            className="text-white text-xl w-full py-5 flex justify-center hover:bg-green2 break-words max-w-full drop-shadow-[2px_2px_4px_rgba(0,0,0,0.5)]"
-            onClick={() => setIsMenuOpen(false)}
-          >
-            <p className="break-words max-w-full">Kontakt</p>
-          </Link>
+      <div
+        className={`fixed inset-0 z-40 flex flex-col justify-between bg-forest px-8 pb-10 pt-32 text-white transition-all duration-500 md:hidden ${
+          isMenuOpen
+            ? "visible opacity-100"
+            : "pointer-events-none invisible opacity-0"
+        }`}
+      >
+        <nav className="flex flex-col gap-2">
+          {[...links, { href: "#contact", label: "Kontakt" }].map((l, i) => (
+            <Link
+              key={l.href}
+              href={l.href}
+              onClick={() => setIsMenuOpen(false)}
+              className="flex items-baseline gap-4 border-b border-white/10 py-4 font-serif text-3xl font-light"
+            >
+              <span className="font-sans text-xs text-oak">0{i + 1}</span>
+              {l.label}
+            </Link>
+          ))}
+        </nav>
+        <div className="text-sm text-white/70">
+          <p>Iwona Nagacz · N20 Nieruchomości</p>
+          <a href="tel:+48790557503" className="text-white">
+            +48 790 557 503
+          </a>
         </div>
-      )}
+      </div>
     </header>
   );
 }

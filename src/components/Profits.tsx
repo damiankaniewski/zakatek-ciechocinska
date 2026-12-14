@@ -9,89 +9,93 @@ import {
 } from "react-icons/fa";
 import { MdBalcony } from "react-icons/md";
 
+const profitItems = [
+  {
+    icon: MdBalcony,
+    title: "Duże balkony",
+    description:
+      "Przestronne balkony to dodatkowa przestrzeń do odpoczynku na świeżym powietrzu.",
+  },
+  {
+    icon: FaCar,
+    title: "Garaż podziemny",
+    description:
+      "Miejsca postojowe w hali garażowej pod budynkiem, chronione przed deszczem i śniegiem.",
+  },
+  {
+    icon: FaShieldAlt,
+    title: "Ogrodzony teren",
+    description:
+      "Brama wjazdowa i ogrodzenie zapewniają bezpieczeństwo i prywatność mieszkańców.",
+  },
+  {
+    icon: FaSeedling,
+    title: "Ogródki na parterze",
+    description:
+      "Mieszkania na parterze od strony ogrodu mają własne, zielone ogródki.",
+  },
+  {
+    icon: FaBoxOpen,
+    title: "Komórki lokatorskie",
+    description:
+      "Dodatkowe miejsce do przechowywania rowerów, opon czy sezonowych rzeczy.",
+  },
+  {
+    icon: FaTree,
+    title: "Spokojna okolica",
+    description:
+      "Zielone tereny i ciche sąsiedztwo, a jednocześnie blisko do miejskiej infrastruktury.",
+  },
+  {
+    icon: FaBus,
+    title: "Komunikacja",
+    description:
+      "Pętla tramwajowo-autobusowa Borek Fałęcki ok. 1,6 km i szybki dojazd do Zakopiańskiej, obwodnicy oraz A4.",
+  },
+  {
+    icon: FaShoppingBag,
+    title: "Sklepy i usługi",
+    description:
+      "Sklepy, przedszkola, przychodnie i apteki w okolicy, szkoła podstawowa niespełna 1 km od budynku.",
+  },
+];
+
 export default function Profits() {
-  const profitItems = [
-    {
-      icon: <MdBalcony className="text-green4 text-5xl" />,
-      title: "Duże balkony",
-      description:
-        "Przestronne balkony to dodatkowa przestrzeń do odpoczynku na świeżym powietrzu.",
-    },
-    {
-      icon: <FaCar className="text-green4 text-5xl" />,
-      title: "Garaż podziemny",
-      description:
-        "Miejsca postojowe w hali garażowej pod budynkiem, chronione przed deszczem i śniegiem.",
-    },
-    {
-      icon: <FaShieldAlt className="text-green4 text-5xl" />,
-      title: "Ogrodzony teren",
-      description:
-        "Zamknięte osiedle z bramą wjazdową zapewnia bezpieczeństwo i prywatność mieszkańców.",
-    },
-    {
-      icon: <FaSeedling className="text-green4 text-5xl" />,
-      title: "Ogródki na parterze",
-      description:
-        "Mieszkania na parterze od strony ogrodu mają własne, zielone ogródki.",
-    },
-    {
-      icon: <FaBoxOpen className="text-green4 text-5xl" />,
-      title: "Komórki lokatorskie",
-      description:
-        "Dodatkowe miejsce do przechowywania rowerów, opon czy sezonowych rzeczy.",
-    },
-    {
-      icon: <FaTree className="text-green4 text-5xl" />,
-      title: "Spokojna okolica",
-      description:
-        "Zielone tereny i ciche sąsiedztwo, a jednocześnie blisko do miejskiej infrastruktury.",
-    },
-    {
-      icon: <FaBus className="text-green4 text-5xl" />,
-      title: "Komunikacja",
-      description:
-        "Pętla tramwajowo-autobusowa Borek Fałęcki w pobliżu i szybki dojazd do autostrady A4.",
-    },
-    {
-      icon: <FaShoppingBag className="text-green4 text-5xl" />,
-      title: "Sklepy i usługi",
-      description:
-        "CH Zakopianka oraz liczne sklepy i punkty usługowe w niedalekiej odległości.",
-    },
-  ];
   return (
-    <section
-      id="profits"
-      className="w-full h-full flex flex-col items-center bg-grey relative scroll-mt-20"
-    >
-      <div>
-        <p className="text-3xl sm:text-4xl lg:text-6xl text-green4 pt-10 font-bold break-words max-w-full">
-          PROFITY
-        </p>
-      </div>
-      <div className="flex w-full h-full flex-col p-10">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          {profitItems.map((item, index) => (
+    <section id="profits" className="scroll-mt-20 py-24 lg:py-32">
+      <div className="container-x">
+        <div
+          className="flex flex-col justify-between gap-6 lg:flex-row lg:items-end"
+          data-aos="fade-up"
+        >
+          <div>
+            <p className="eyebrow">02 — Atuty</p>
+            <h2 className="section-title mt-6 max-w-2xl">
+              Wszystko, czego potrzeba <em className="text-oak">na co dzień</em>
+              .
+            </h2>
+          </div>
+          <p className="max-w-sm text-mist">
+            Kameralna skala, zieleń wokół i praktyczne udogodnienia – bez
+            kompromisów w wygodzie życia w mieście.
+          </p>
+        </div>
+
+        <div className="mt-14 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          {profitItems.map(({ icon: Icon, title, description }, index) => (
             <div
-              key={index}
-              className="w-full flex flex-col text-green4 justify-center items-center px-4 space-y-3 max-md:pt-5"
+              key={title}
+              className="group flex flex-col rounded-3xl border border-ink/5 bg-white p-7 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_20px_40px_-20px_rgba(28,31,29,0.25)]"
               data-aos="fade-up"
-              data-aos-delay={index * 100}
+              data-aos-delay={(index % 4) * 80}
             >
-              <div className="max-md:h-full h-20 flex justify-center items-center">
-                {item.icon}
+              <div className="flex h-12 w-12 items-center justify-center rounded-full bg-sand text-oak-dark transition-colors duration-300 group-hover:bg-forest group-hover:text-white">
+                <Icon className="h-5 w-5" />
               </div>
-              <div className="max-md:h-full h-12 lg:h-16 flex justify-center items-center">
-                <p className="font-semibold text-lg xl:text-xl text-center">
-                  {item.title}
-                </p>
-              </div>
-              <div className="max-md:h-full h-16 lg:h-28 xl:h-24 flex justify-center items-center">
-                <p className="text-base xl:text-lg text-center">
-                  {item.description}
-                </p>
-              </div>
+              <h3 className="mt-8 font-serif text-xl">{title}</h3>
+              <p className="mt-2 text-sm leading-relaxed text-mist">
+                {description}
+              </p>
             </div>
           ))}
         </div>
