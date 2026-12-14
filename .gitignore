@@ -8,3 +8,6 @@ next-env.d.ts
 
 # surowe rendery 10 MB+ (wersje webowe są w public/)
 assets/*.jpg
+
+# funkcje AWS Lambda i pliki harvestera – prywatne, poza repozytorium
+aws/
