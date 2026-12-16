@@ -16,31 +16,32 @@ export default function HomeSection() {
     >
       <div
         className="absolute inset-0 scale-105 bg-render1_mobile bg-cover bg-center md:bg-render1"
-        data-aos="zoom-out"
-        data-aos-duration="2500"
       />
       {/* Przyciemnienie pod tekstem: od dołu (mobile) i od lewej (desktop) */}
       <div className="absolute inset-0 bg-gradient-to-t from-ink/95 via-ink/75 to-ink/45 md:from-ink/90 md:via-ink/40 md:to-ink/20" />
       <div className="absolute inset-0 hidden bg-gradient-to-r from-ink/80 via-ink/45 to-transparent md:block" />
 
       <div className="container-x relative z-10 pb-8 pt-32 sm:pb-10 sm:pt-40 lg:pb-14">
-        <p
-          className="eyebrow !text-white/90 [text-shadow:0_1px_8px_rgba(0,0,0,0.5)] before:!bg-white/60"
-          data-aos="fade-up"
-        >
-          <span className="sm:hidden">ul. Ciechocińska · Kraków</span>
-          <span className="hidden sm:inline">
-            Nowa inwestycja · ul. Ciechocińska, Kraków
+        {/* Nadtytuł jest częścią h1, żeby nagłówek strony mówił, co i gdzie sprzedajemy */}
+        <h1>
+          <span
+            className="eyebrow !text-white/90 [text-shadow:0_1px_8px_rgba(0,0,0,0.5)] before:!bg-white/60"
+            data-aos="fade-up"
+          >
+            <span>
+              <span className="hidden sm:inline">Nowe mieszkania · </span>
+              ul. Ciechocińska, Kraków
+            </span>
+          </span>{" "}
+          <span
+            className="mt-6 block max-w-4xl font-serif text-[44px] font-light leading-[1.02] tracking-tight [text-shadow:0_2px_24px_rgba(0,0,0,0.45)] sm:text-6xl lg:text-[88px]"
+            data-aos="fade-up"
+            data-aos-delay="150"
+          >
+            Zamieszkaj tak,
+            <br />
+            <em className="font-normal text-[#EED8B4]">jak zawsze chciałeś.</em>
           </span>
-        </p>
-        <h1
-          className="mt-6 max-w-4xl font-serif text-[44px] font-light leading-[1.02] tracking-tight [text-shadow:0_2px_24px_rgba(0,0,0,0.45)] sm:text-6xl lg:text-[88px]"
-          data-aos="fade-up"
-          data-aos-delay="150"
-        >
-          Zamieszkaj tak,
-          <br />
-          <em className="font-normal text-[#EED8B4]">jak zawsze chciałeś.</em>
         </h1>
         <p
           className="mt-6 max-w-xl text-base text-white/90 [text-shadow:0_1px_12px_rgba(0,0,0,0.6)] sm:text-lg"

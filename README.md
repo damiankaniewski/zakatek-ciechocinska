@@ -18,6 +18,7 @@ z `src/data/apartments.seed.json` (dane z cennika z 24.11.2026). W buildzie prod
 
 | Zmienna | Opis |
 |---|---|
+| `GOOGLE_SITE_VERIFICATION` | opcjonalny kod weryfikacyjny Google Search Console |
 | `NEXT_PUBLIC_APARTMENTS_API` | GET, zwraca `{ body: [...] }`, `{ body: "<json>" }` albo `[...]` |
 | `NEXT_PUBLIC_MAIL_API` | POST `{ email, subject, message }`, czyli endpoint send-mail |
 | `NEXT_PUBLIC_MAIL_API_KEY` | nagłówek `x-api-key` |
@@ -44,6 +45,16 @@ aws cloudfront create-invalidation --distribution-id <id> --paths "/*"
 ```
 
 Zmienne `NEXT_PUBLIC_*` są wkompilowywane w kod podczas `npm run build`, dlatego muszą być ustawione przed buildem.
+
+## SEO
+
+- Tytuł, opis i domena: `src/lib/site.ts`. Dane strukturalne (schema.org): `src/components/JsonLd.tsx`.
+- `robots.txt`, `sitemap.xml` i `manifest.webmanifest` generują się podczas builda z plików w `src/app/`.
+- Podgląd linku (Facebook, WhatsApp): `src/app/opengraph-image.jpg`, 1200×630.
+- Lista mieszkań jest wpisywana do HTML podczas builda, a w przeglądarce odświeżana z API. Po zmianie cen warto
+  zbudować i wgrać stronę ponownie (`prebuild` czyści cache Next.js, żeby build nie użył starych cen).
+- W CloudFront ustaw stronę błędu dla 403 i 404 na `/404.html` z kodem odpowiedzi 404.
+- Oryginały grafik (JPG) są w `assets/`, na stronie używane są wersje WebP z `public/`.
 
 ## Karty mieszkań (rzuty PDF)
 

@@ -69,10 +69,10 @@ export default function Investment() {
             data-aos="fade-up"
           >
             <Image
-              src="/ciechocinska_front.jpg"
-              alt="Zakątek Ciechocińska – widok od frontu"
-              width={2400}
-              height={1341}
+              src="/ciechocinska_front.webp"
+              alt="Zakątek Ciechocińska – wizualizacja budynku od frontu, Kraków Jugowice"
+              width={1920}
+              height={1073}
               sizes="(min-width: 1280px) 1216px, 100vw"
               className="aspect-[4/3] w-full object-cover sm:aspect-[16/8]"
             />
@@ -119,10 +119,10 @@ export default function Investment() {
             data-aos="fade-right"
           >
             <Image
-              src="/ciechocinska_ogrod.jpg"
-              alt="Ogródki i balkony od strony zieleni"
-              width={2400}
-              height={1341}
+              src="/ciechocinska_ogrod.webp"
+              alt="Ogródki i duże balkony mieszkań w Zakątku Ciechocińska"
+              width={1920}
+              height={1073}
               sizes="(min-width: 1024px) 50vw, 100vw"
               className="aspect-[4/5] w-full object-cover object-[60%_50%]"
             />

@@ -19,12 +19,12 @@ export default {
         mist: "#6B6F69",
       },
       fontFamily: {
-        serif: ['"Fraunces"', "Georgia", "serif"],
-        sans: ['"Manrope"', "Arial", "Helvetica", "sans-serif"],
+        serif: ["var(--font-fraunces)", "Georgia", "serif"],
+        sans: ["var(--font-manrope)", "Arial", "Helvetica", "sans-serif"],
       },
       backgroundImage: {
-        render1: "url('/ciechocinska_front.jpg')",
-        render1_mobile: "url('/ciechocinska_front_mobile.jpg')",
+        render1: "url('/ciechocinska_front.webp')",
+        render1_mobile: "url('/ciechocinska_front_mobile.webp')",
       },
     },
   },

@@ -95,7 +95,9 @@ function PriceHistory({ apt }: { apt: Apartment }) {
         {apt.price_history && apt.price_history.length > 0 ? (
           apt.price_history.map((entry, id) => (
             <span key={id} className="block font-semibold">
-              {new Date(entry.date).toLocaleDateString("pl-PL")} –{" "}
+              {new Date(entry.date).toLocaleDateString("pl-PL", {
+                timeZone: "Europe/Warsaw",
+              })} –{" "}
               {formatPrice(entry.cena)} zł
             </span>
           ))
@@ -134,9 +136,13 @@ function DetailsLink({ apt }: { apt: Apartment }) {
   );
 }
 
-export default function Apartments() {
-  const [apartments, setApartments] = useState<Apartment[]>([]);
-  const [loading, setLoading] = useState(true);
+export default function Apartments({
+  initialApartments,
+}: {
+  initialApartments: Apartment[];
+}) {
+  const [apartments, setApartments] = useState<Apartment[]>(initialApartments);
+  const [loading, setLoading] = useState(initialApartments.length === 0);
   const [error, setError] = useState(false);
   const [onlyAvailable, setOnlyAvailable] = useState(false);
   const [sort, setSort] = useState<{ key: SortKey; dir: SortDir } | null>(null);
@@ -155,6 +161,7 @@ export default function Apartments() {
       .then(setApartments)
       .catch((err) => {
         console.error("Błąd podczas pobierania danych: ", err);
+        setApartments([]); // nie pokazujemy cen z builda, gdy nie da się ich potwierdzić
         setError(true);
       })
       .finally(() => setLoading(false));
